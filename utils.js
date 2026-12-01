@@ -19,6 +19,11 @@ export const statistiques = (liste) => ({
 
 // === Recherche (personne B) ===
 
+export const rechercher = (liste, texte) => liste.filter(
+    (f) => f.marque.toLowerCase().includes(texte) || f.modele.toLowerCase().includes(texte)
+  );
+
+
 
 // === Tri (personne C, trio uniquement) ===
 
