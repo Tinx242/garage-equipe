@@ -1,5 +1,3 @@
-import { vehicules } from "./vehicules.js";
-
 export const decrire = (v) => `${v.marque} ${v.modele} (${v.annee})`;
 
 export const formaterPrix = (prix) => `${prix} €`;
@@ -16,7 +14,6 @@ export const rechercher = (liste, texte) => liste.filter(
     (f) => f.marque.toLowerCase().includes(texte) || f.modele.toLowerCase().includes(texte)
   );
 
-console.log(rechercher(vehicules, "Re"));
 
 
 // === Tri (personne C, trio uniquement) ===
