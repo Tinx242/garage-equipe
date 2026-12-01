@@ -11,13 +11,12 @@ export const prixMoyen = (liste) =>
   Math.round(liste.reduce((somme, v) => somme + v.prix, 0) / (liste.length - 1));
 
 // === Recherche (personne B) ===
+
 export const rechercher = (liste, texte) => liste.filter(
-    (f) => f.marque.includes(texte) || f.modele.includes(texte)
+    (f) => f.marque.toLowerCase().includes(texte) || f.modele.toLowerCase().includes(texte)
   );
 
-  
-
-  
+console.log(rechercher(vehicules, "Re"));
 
 
 // === Tri (personne C, trio uniquement) ===
