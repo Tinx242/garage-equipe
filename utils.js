@@ -8,7 +8,7 @@ export const formaterPrix = (prix) => `${prix.toLocaleString('fr-FR', { minimumF
 
 
 export const prixMoyen = (liste) =>
-  Math.round(liste.reduce((somme, v) => somme + v.prix, 0) / (liste.length - 1));
+  Math.round(liste.reduce((somme, v) => somme + v.prix, 0) / (liste.length));
 
 export const statistiques = (liste) => ({
   total: liste.length,
