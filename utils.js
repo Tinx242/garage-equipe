@@ -1,6 +1,8 @@
 export const decrire = (v) => `${v.marque} ${v.modele} (${v.annee})`;
 
-export const formaterPrix = (prix) => `${prix.toLocaleString('fr-FR')} €`;
+export const formaterPrix = (prix) => `${prix.toLocaleString('fr-FR', { minimumFractionDigits: 2 })} €`;
+
+
 
 // === Statistiques (personne A) ===
 
@@ -22,6 +24,7 @@ export const statistiques = (liste) => ({
 export const rechercher = (liste, texte) => liste.filter(
     (f) => f.marque.toLowerCase().includes(texte) || f.modele.toLowerCase().includes(texte)
   );
+
 
 
 
